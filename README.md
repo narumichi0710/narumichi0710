@@ -4,7 +4,7 @@ Senior Mobile Engineer with full-stack experience.
 
 # 🚀 Products
  
-- **Akete.me** – Announcement links for life events
+- **Akete.me** – Announcement links for your loved ones
   - Gender reveal link [![Web](https://img.shields.io/badge/Web-akete.me-0D96F6?logo=googlechrome&logoColor=white)](https://akete.me/gender-reveal)
   - Pregnancy announcement link [![Web](https://img.shields.io/badge/Web-akete.me-0D96F6?logo=googlechrome&logoColor=white)](https://akete.me/pregnancy-announcement)
 - **Marry Me** – Proposal planning app for iOS
