@@ -6,7 +6,7 @@ Senior Mobile Engineer with full-stack experience.
  
 - **Akete.me**
   - Gender reveal link for families [![Web](https://img.shields.io/badge/Web-akete.me-0D96F6?logo=googlechrome&logoColor=white)](https://akete.me/gender-reveal)
-  - Pregnancy announcement link for families
+  - Pregnancy announcement link for families [![Web](https://img.shields.io/badge/Web-akete.me-0D96F6?logo=googlechrome&logoColor=white)](https://akete.me/pregnancy-announcement)
 - **Marry Me** – Proposal planning app for iOS
 [![App Store](https://img.shields.io/badge/App%20Store-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/marry-me-proposal-app/id6760957663)
 - **flipy** – Two-handed flick keyboard for iOS
